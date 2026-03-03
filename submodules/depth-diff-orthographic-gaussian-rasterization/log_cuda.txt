@@ -1,0 +1,372 @@
+running install
+running bdist_egg
+running egg_info
+writing diff_gaussian_rasterization.egg-info/PKG-INFO
+writing dependency_links to diff_gaussian_rasterization.egg-info/dependency_links.txt
+writing top-level names to diff_gaussian_rasterization.egg-info/top_level.txt
+reading manifest file 'diff_gaussian_rasterization.egg-info/SOURCES.txt'
+adding license file 'LICENSE.md'
+writing manifest file 'diff_gaussian_rasterization.egg-info/SOURCES.txt'
+installing library code to build/bdist.linux-x86_64/egg
+running install_lib
+running build_py
+running build_ext
+building 'diff_gaussian_rasterization._C' extension
+[1/2] /usr/local/cuda/bin/nvcc --generate-dependencies-with-compile --dependency-output /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/cuda_rasterizer/rasterizer_impl.o.d -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/torch/csrc/api/include -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/TH -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/THC -I/usr/local/cuda/include -I/home/hleblond/anaconda3/envs/GLOBE/include/python3.11 -c -c /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/cuda_rasterizer/rasterizer_impl.cu -o /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/cuda_rasterizer/rasterizer_impl.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -I/home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/third_party/glm/ -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_86,code=compute_86 -gencode=arch=compute_86,code=sm_86 -std=c++17
+/usr/include/glm/detail/type_vec2.hpp(94): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/usr/include/glm/detail/type_vec2.hpp(94): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec2.hpp(95): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec2.hpp(95): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec2.hpp(143): warning #20012-D: __device__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec2.hpp(143): warning #20012-D: __host__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec3.hpp(98): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec3.hpp(98): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec3.hpp(99): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec3.hpp(99): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec3.hpp(176): warning #20012-D: __device__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec3.hpp(176): warning #20012-D: __host__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec4.hpp(97): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec4.hpp(97): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec4.hpp(98): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec4.hpp(98): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec4.hpp(249): warning #20012-D: __device__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec4.hpp(249): warning #20012-D: __host__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat2x2.hpp(35): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat2x2.hpp(35): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat2x3.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat2x3.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat2x4.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat2x4.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat3x2.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat3x2.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat3x3.hpp(35): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat3x3.hpp(35): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat3x4.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat3x4.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat4x2.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat4x2.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat4x3.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat4x3.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat4x4.hpp(35): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat4x4.hpp(35): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec1.hpp(95): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec1.hpp(95): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec1.hpp(96): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec1.hpp(96): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec1.hpp(132): warning #20012-D: __device__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec1.hpp(132): warning #20012-D: __host__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec2.hpp(94): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/usr/include/glm/detail/type_vec2.hpp(94): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec2.hpp(95): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec2.hpp(95): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec2.hpp(143): warning #20012-D: __device__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec2.hpp(143): warning #20012-D: __host__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec3.hpp(98): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec3.hpp(98): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec3.hpp(99): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec3.hpp(99): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec3.hpp(176): warning #20012-D: __device__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec3.hpp(176): warning #20012-D: __host__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec4.hpp(97): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec4.hpp(97): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec4.hpp(98): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec4.hpp(98): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec4.hpp(249): warning #20012-D: __device__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec4.hpp(249): warning #20012-D: __host__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat2x2.hpp(35): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat2x2.hpp(35): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat2x3.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat2x3.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat2x4.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat2x4.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat3x2.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat3x2.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat3x3.hpp(35): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat3x3.hpp(35): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat3x4.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat3x4.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat4x2.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat4x2.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat4x3.hpp(36): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat4x3.hpp(36): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_mat4x4.hpp(35): warning #20012-D: __device__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_mat4x4.hpp(35): warning #20012-D: __host__ annotation is ignored on a function("mat") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec1.hpp(95): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec1.hpp(95): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec1.hpp(96): warning #20012-D: __device__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec1.hpp(96): warning #20012-D: __host__ annotation is ignored on a function("vec") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/usr/include/glm/detail/type_vec1.hpp(132): warning #20012-D: __device__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                  ^
+
+/usr/include/glm/detail/type_vec1.hpp(132): warning #20012-D: __host__ annotation is ignored on a function("operator=") that is explicitly defaulted on its first declaration
+   __attribute__((device)) __attribute__((host)) 
+                                          ^
+
+/home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/cuda_rasterizer/auxiliary.h(151): warning #177-D: variable "p_proj" was declared but never referenced
+   float3 p_proj = { p_hom.x * p_w, p_hom.y * p_w, p_hom.z * p_w };
+          ^
+
+[2/2] /usr/local/cuda/bin/nvcc --generate-dependencies-with-compile --dependency-output /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/rasterize_points.o.d -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/torch/csrc/api/include -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/TH -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/THC -I/usr/local/cuda/include -I/home/hleblond/anaconda3/envs/GLOBE/include/python3.11 -c -c /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/rasterize_points.cu -o /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/rasterize_points.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -I/home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/third_party/glm/ -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_86,code=compute_86 -gencode=arch=compute_86,code=sm_86 -std=c++17
+FAILED: /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/rasterize_points.o 
+/usr/local/cuda/bin/nvcc --generate-dependencies-with-compile --dependency-output /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/rasterize_points.o.d -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/torch/csrc/api/include -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/TH -I/home/hleblond/anaconda3/envs/GLOBE/lib/python3.11/site-packages/torch/include/THC -I/usr/local/cuda/include -I/home/hleblond/anaconda3/envs/GLOBE/include/python3.11 -c -c /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/rasterize_points.cu -o /home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/rasterize_points.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -I/home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/third_party/glm/ -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_86,code=compute_86 -gencode=arch=compute_86,code=sm_86 -std=c++17
+/home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/rasterize_points.cu(114): error: argument of type "bool" is incompatible with parameter of type "float *"
+    orthographic,
+    ^
+
+/home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/rasterize_points.cu(116): error: argument of type "bool" is incompatible with parameter of type "int *"
+    debug);
+    ^
+
+2 errors detected in the compilation of "/home/hleblond/Bureau/PhD/GLOBE/submodules/depth-diff-orthographic-gaussian-rasterization/rasterize_points.cu".
+ninja: build stopped: subcommand failed.

@@ -1,0 +1,20 @@
+name: BEVSplatReg
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - cudatoolkit=11.6
+  - plyfile
+  - python=3.11.8
+  - pip=22.3.1
+  - pytorch=1.12.1
+  - torchaudio=0.12.1
+  - torchvision=0.13.1
+  - tqdm
+  - pip:
+    - submodules/depth-diff-orthographic-gaussian-rasterization
+    - submodules/simple-knn
+    - submodules/Lightglue
+    - opencv-python
+    - joblib

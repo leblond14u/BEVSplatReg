@@ -1,0 +1,7 @@
+# ninja log v5
+0	3004	1771515481337225385	/home/hleblond/Bureau/PhD/GLOBE_final/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/cuda_rasterizer/forward.o	cb58b2a1095ef28a
+0	3145	1771515481478226320	/home/hleblond/Bureau/PhD/GLOBE_final/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/cuda_rasterizer/backward.o	e4f23cdcf30db1e0
+0	10843	1771515489173277367	/home/hleblond/Bureau/PhD/GLOBE_final/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/cuda_rasterizer/rasterizer_impl.o	96f9e8ad5e2d510e
+0	17543	1771515495868321778	/home/hleblond/Bureau/PhD/GLOBE_final/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/ext.o	71f7bb04a1afbc04
+0	53145	1771515531462557891	/home/hleblond/Bureau/PhD/GLOBE_final/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/rasterize_points.o	d3298750ca202f01
+18	16506	1771515973240473159	/home/hleblond/Bureau/PhD/GLOBE_final/submodules/depth-diff-orthographic-gaussian-rasterization/build/temp.linux-x86_64-cpython-311/ext.o	71f7bb04a1afbc04
