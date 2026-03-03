@@ -30,7 +30,7 @@ EVAL = True # Set to True to test the code with the ground truth data
 scenes = ["Barn", "Caterpillar", "Courthouse", "Family", "Francis", "Horse", "Ignatius", "Lighthouse", "Palace", "Playground", "Temple", "Train", "Truck"]
 
 if __name__=="__main__":
-    for overlap in [20]: # , 40, 60
+    for overlap in [20, 40, 60]: 
         print(f"---- Start of evaluation on the ovelap {overlap} ----")
         DATASET_PATH = f"/home/hleblond/Bureau/DATASET_DATA/DATASETS_DATA/tank_and_temples/Z_aligned/GS_processed/{overlap}_percent/"
 

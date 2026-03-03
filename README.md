@@ -20,8 +20,42 @@ Unlike existing 3D registration methods, which become inefficient as the number 
 
 ![My Image](assets/Presentation_figure.jpg)
 
-## Code Availability
+## Local Setup 
 
-The code for this project is still under preparation.  
-It will be made publicly available in this repository at a later stage.  
-Thank you for your patience and interest in our work!
+Our default, provided install method is based on Conda package and environment management:
+```shell
+conda env create --file environment.yml
+conda activate BEVSplatReg
+```
+
+## Modifications
+
+If you can afford the disk space, we recommend using our environment files for setting up a training environment identical to ours. If you want to make modifications, please note that major version changes might affect the results of our method.
+
+## Running the demo
+### Preprocessed dataset download
+
+Before running the demo, download the preprocessed dataset from:
+[This link - DOREL repository](https://doi.org/10.57745/ESBF7R)
+
+This dataset contains the preprocessed Tanks and Temples dataset with scenes aligned along the Z axis and processed with different overlap ratios: 0.2, 0.4, and 0.6.
+
+Files included:
+
+- `GS__Z_aligned_dataset.zip` – base images and GS dataset for training the scenes.
+- `GS_trained_data.zip` – pretrained GS scenes for direct testing of our method.
+
+After downloading, extract the contents to your desired directory.
+
+
+### running the demo
+1. Modify the paths in `globe_eval_tank_temples.py` (lines 35, 45, and 46) to point to:
+
+    - The preprocessed dataset
+    - The pretrained GS data
+
+2. Run the demo script:
+
+    ```python globe_eval_tank_temples.py```
+
+
