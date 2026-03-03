@@ -59,4 +59,23 @@ After downloading, extract the contents to your desired directory.
 
     ```python globe_eval_tank_temples.py```
 
+## 🔗 Citation
+
+```bibtex
+@inproceedings{leblond:hal-05444500,
+  TITLE = {{Gaussian Splatting Map Registration with Orthographic Bird's-Eye-View Renderings}},
+  AUTHOR = {Leblond, Hugo and Simon, Gilles and Martins, Renato and Demonceaux, C{\'e}dric and Berger, Marie-Odile},
+  URL = {https://inria.hal.science/hal-05444500},
+  BOOKTITLE = {{WACV 2026 - IEEE/CVF Winter Conference on Applications of Computer Vision}},
+  ADDRESS = {Tucson (Arizona ), United States},
+  ORGANIZATION = {{IEEE/CVF}},
+  YEAR = {2026},
+  MONTH = Mar,
+  KEYWORDS = {registration ; gaussian splatting ; 3D vision},
+  PDF = {https://inria.hal.science/hal-05444500v1/file/Registration_of_Gaussian_Splatting_Scene_Representations_with_Orthographic_Bird_s_Eye_View_Renderings-9.pdf},
+  HAL_ID = {hal-05444500},
+  HAL_VERSION = {v1},
+}
+```
+
 
