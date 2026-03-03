@@ -43,7 +43,7 @@ This dataset contains the preprocessed Tanks and Temples dataset with scenes ali
 
 Files included:
 
-- `GS__Z_aligned_dataset.zip` – base images and GS dataset for training the scenes.
+- `GS_Z_aligned_dataset.zip` – base images and GS dataset for training the scenes.
 - `GS_trained_data.zip` – pretrained GS scenes for direct testing of our method.
 
 After downloading, extract the contents to your desired directory.
