@@ -36,7 +36,8 @@ If you can afford the disk space, we recommend using our environment files for s
 ### Preprocessed dataset download
 
 Before running the demo, download the preprocessed dataset from:
-[This link - DOREL repository](https://doi.org/10.57745/ESBF7R)
+
+[This link - DOREL repository](https://doi.org/10.57745/ESBF7R) (will be opened soon)
 
 This dataset contains the preprocessed Tanks and Temples dataset with scenes aligned along the Z axis and processed with different overlap ratios: 0.2, 0.4, and 0.6.
 
