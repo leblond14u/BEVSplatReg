@@ -1,3 +1,9 @@
+<br>
+<p align="center">
+<img src="assets/logo.png" style="height:200px">
+</p>
+
+
 # Gaussian Splatting Map Registration with Orthographic Bird’s-Eye-View Renderings
 
 🌟 **Official Repository of the Paper**  
