@@ -11,7 +11,12 @@
 ¹ Université de Lorraine, INRIA, LORIA, France  
 ² Université Bourgogne Franche-Comté, CNRS, ICB, France  
 
-🟢 **Accepted to WACV 2026**
+<br>
+<p align="center">
+    <img src="assets/logo_inria.png" width="700">
+</p>
+
+🟢 **Accepted and presented to WACV 2026**
 
 
 ---
