@@ -62,14 +62,16 @@ After downloading, extract the contents to your desired directory.
 ## 🔗 Citation
 
 ```bibtex
-@InProceedings{Leblond_2026_WACV,
-    author    = {Leblond, H. and Simon, G. and Martins, R. and Demonceaux, C. and Berger, M.-O.},
-    title     = {Gaussian Splatting Map Registration with Orthographic Bird's-Eye-View Renderings},
-    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
-    month     = {March},
-    year      = {2026},
-    pages     = {6080-6089}
-}
+@INPROCEEDINGS{11492142,
+  author={Leblond, H. and Simon, G. and Martins, R. and Demonceaux, C. and Berger, M.-O.},
+  booktitle={2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)}, 
+  title={Gaussian Splatting Map Registration with Orthographic Bird’s-Eye-View Renderings}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={6080-6089},
+  keywords={Filtering;Filters;Anisotropic;Location awareness;Pixel;Indoor environment;Mobile communication;Protocols;HTTP;Digital images;gaussian splatting;registration;orthographic rendering;feature matching;place recognition},
+  doi={10.1109/WACV61042.2026.00588}}
 ```
 
 
