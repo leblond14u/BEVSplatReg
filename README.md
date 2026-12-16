@@ -18,6 +18,7 @@
 
 🟢 **Accepted and presented to WACV 2026**
 
+Access to gitlab repo here : https://gitlab.inria.fr/tangram/bev-splatreg 
 
 ---
 
